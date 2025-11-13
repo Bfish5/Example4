@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Master Barber – Glenelg, MD</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fff;
+        color: #111;
+        line-height: 1.6;
+    }
+
+    /* Basic Layout */
+    header, section {
+        padding: 60px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    /* Hero */
+    .hero {
+        background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1500&q=80')
+            center/cover no-repeat;
+        color: white;
+        text-align: center;
+        padding: 120px 20px;
+    }
+    .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+        text-shadow: 0 0 10px black;
+    }
+    .hero p {
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+    }
+    .hero .walkin-badge {
+        display: inline-block;
+        padding: 12px 25px;
+        background: #d4af37;
+        color: #111;
+        font-weight: bold;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+    .hero .walkin-badge:hover {
+        background: #fff;
+        transform: scale(1.05);
+    }
+
+    /* Cards / Review Boxes */
+    .reviews {
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .review {
+        background: #f5f5f5;
+        padding: 20px;
+        border-left: 5px solid #d4af37;
+        border-radius: 6px;
+    }
+
+    /* Contact */
+    .contact-info p {
+        margin: 8px 0;
+        font-size: 1.1rem;
+    }
+
+    .call-btn {
+        display: inline-block;
+        background: #c8102e;
+        color: white;
+        padding: 12px 25px;
+        margin-top: 20px;
+        font-size: 1.2rem;
+        border-radius: 6px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+    .call-btn:hover {
+        background: #a00d25;
+        transform: scale(1.05);
+    }
+
+    /* Section Titles */
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+        border-left: 6px solid #d4af37;
+        padding-left: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HERO HEADER -->
+<header class="hero">
+    <h1>Master Barber</h1>
+    <p>Precision Cuts • Clean Fades • True Craftsmanship</p>
+    <div class="walkin-badge">WALK-INS WELCOME</div>
+</header>
+
+<!-- OUR MISSION -->
+<section id="mission">
+    <h2>Our Mission</h2>
+    <p>
+        At Master Barber, our mission is simple: deliver sharp cuts, clean fades,
+        and a fresh style that keeps you feeling confident. We believe in skilled
+        craftsmanship, real conversations, and serving our Glenelg community with pride.
+    </p>
+</section>
+
+<!-- ABOUT US -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Master Barber has been a trusted shop in Glenelg for years — known for its
+        friendly environment, skilled barbers, and attention to detail. Whether you
+        want a modern fade or a classic trim, our barbers bring experience and precision
+        to every cut. We treat every customer like family.
+    </p>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="reviews">
+
+        <div class="review">
+            <p><strong>⭐️⭐️⭐️⭐️⭐️ – Mark T.</strong></p>
+            <p>“Best barbershop in Howard County. They take their time and the fade is always clean. Highly recommend.”</p>
+        </div>
+
+        <div class="review">
+            <p><strong>⭐️⭐️⭐️⭐️⭐️ – Jason R.</strong></p>
+            <p>“Friendly, professional, and great energy. I’ve been coming here for months. Never had a bad cut.”</p>
+        </div>
+
+        <div class="review">
+            <p><strong>⭐️⭐️⭐️⭐️⭐️ – Alex G.</strong></p>
+            <p>“Walked in, got seated fast, and left looking fresh. The shop feels like home.”</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-info">
+        <p><strong>Address:</strong> [Insert Address]</p>
+        <p><strong>Phone:</strong> <a href="tel:[Insert Phone #]">[Insert Phone #]</a></p>
+        <p><strong>Email:</strong> <a href="mailto:[Insert Email]">[Insert Email]</a></p>
+        <p><strong>Hours:</strong> [Insert Hours]</p>
+        <p><strong>Booking:</strong> Walk-In Only</p>
+    </div>
+
+    <a class="call-btn" href="tel:[Insert Phone #]">Call Now</a>
+</section>
+
+</body>
+</html>
